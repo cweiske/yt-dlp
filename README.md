@@ -763,7 +763,7 @@ Tip: Use `CTRL`+`F` (or `Command`+`F`)  to search by keywords
     --no-quiet                      Deactivate quiet mode. (Default)
     --no-warnings                   Ignore warnings
     -s, --simulate                  Do not download the video and do not write
-                                    anything to disk
+                                    anything to disk ("dry-run")
     --no-simulate                   Download the video even if printing/listing
                                     options are used
     --ignore-no-formats-error       Ignore "No video formats" error. Useful for
